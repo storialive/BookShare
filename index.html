@@ -1,0 +1,54 @@
+
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Progetti • StoriaLive (Mirror informativo)</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/icons/icon-192.png">
+  <meta name="theme-color" content="#1f2937">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Progetti • StoriaLive</h1>
+    <p class="subtitle">Raccolta informativa con link alle pagine ufficiali</p>
+    <nav><a href="/" aria-current="page">Home</a> <a href="/about.html">About</a></nav>
+  </header>
+
+  <main id="grid" class="cards"></main>
+
+  <footer>
+    <small>
+      Fonte: <a href="https://www.storialive.it/progetti.asp" rel="noopener">storialive.it</a> •
+      Questa web app non è affiliata né sostituisce il sito ufficiale. Contenuti e marchi © dei rispettivi proprietari.
+    </small>
+  </footer>
+
+  <script type="module">
+    import projects from './content/projects.json' assert { type: 'json' };
+
+    const grid = document.getElementById('grid');
+    projects.forEach(p => {
+      const a = document.createElement('a');
+      a.className = 'card';
+      a.href = p.href;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.innerHTML = `
+        <img src="${p.image}" alt="${p.title}">
+        <div class="card-body">
+          <h2>${p.title}</h2>
+          <p>${p.summary}</p>
+          <span class="badge">${p.category}</span>
+        </div>`;
+      grid.appendChild(a);
+    });
+
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/sw.js');
+    }
+  </script>
+</body>
+</html>

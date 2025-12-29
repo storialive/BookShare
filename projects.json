@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Castelletto di Alvito",
+    "href": "https://www.storialive.it/castelletto.asp",
+    "image": "https://www.storialive.it/images/castelletto.jpg",
+    "summary": "Progetto di valorizzazione e ricostruzione storica legato al Castelletto di Alvito.",
+    "category": "Ricostruzione"
+  },
+  {
+    "title": "ValcominoQR.it",
+    "href": "https://www.storialive.it/valcominoqr.asp",
+    "image": "https://www.storialive.it/images/valcominoqr.jpg",
+    "summary": "Mappa interattiva dei siti storici della Valle di Comino con contenuti multimediali.",
+    "category": "Digitale"
+  },
+  {
+    "title": "Medieval Grand Tour",
+    "href": "https://www.storialive.it/medievalgrandtour.asp",
+    "image": "https://www.storialive.it/images/medieval.jpg",
+    "summary": "Itinerari tematici nel basso Lazio alla riscoperta della storia locale.",
+    "category": "Itinerari"
+  },
+  {
+    "title": "Viaggio nella Storia",
+    "href": "https://www.storialive.it/viaggionellastoria.asp",
+    "image": "https://www.storialive.it/images/viaggio.jpg",
+    "summary": "Conferenze storiche interattive e divulgazione.",
+    "category": "Conferenze"
+  },
+  {
+    "title": "I Cavalieri di Alvito",
+    "href": "https://www.storialive.it/cavalieridialvito.asp",
+    "image": "https://www.storialive.it/images/cavalieri.jpg",
+    "summary": "Ricostruzione del contingente di cavalieri del feudo di Alvito.",
+    "category": "Rievocazione"
+  },
+  {
+    "title": "Storia della Valle di Comino e dintorni",
+    "href": "https://www.storialive.it/storiavalledicomino.asp",
+    "image": "https://www.storialive.it/images/valle.jpg",
+    "summary": "Gruppo Facebook per condividere studi, foto, ricerche e racconti sulla Valle di Comino.",
+    "category": "Community"
+  }
+]
